@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>聚餐決定器</title>
+<script src="ai-backup.js"></script>
 <meta name="description" content="聚餐選擇困難症助手：整合人數、預算、飲食限制與交通，算出對大家都公平的集合點，推薦適合的聚餐類型，再用轉盤或投票幫你拍板。">
 <meta name="theme-color" content="#c8553d">
 <link rel="manifest" href="manifest.json">
@@ -609,7 +610,7 @@ function geminiModelFix(m){var r={'gemini-2.5-flash': 'gemini-3.6-flash', 'gemin
   function toast(msg){ var t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(function(){ t.classList.remove("show"); }, 2600); }
 
   var STORE = {state:"gddState", settings:"gddSettings", api:"gddApi", history:"gddHistory", warn:"gddWarnSeen"};
-  var AI_DEFAULT_MODEL = {gemini:"gemini-3.5-flash", openrouter:"google/gemini-3.5-flash", openai:"gpt-5-mini", claude:"claude-haiku-5-5"};
+  var AI_DEFAULT_MODEL = {gemini:"gemini-3.6-flash", openrouter:"google/gemini-3.6-flash", openai:"gpt-6.1-terra", claude:"claude-haiku-5-5"};
 
   /* ================= 基本資料 ================= */
   var DIETS = [["veg","全素"],["lacto","蛋奶素"],["nobeef","不吃牛"],["nopork","不吃豬"],["nospicy","不吃辣"],["seafood","海鮮過敏"],["halal","清真"],["lowcarb","控糖低醣"],["noraw","不吃生食"]];
